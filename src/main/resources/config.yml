@@ -1,0 +1,15 @@
+# Konfiguracja nagród za głosowanie
+rewards:
+  # Nagrody będą wykonywane w kolejności
+  commands:
+    - "give {player} diamond 1"
+    - "give {player} emerald 2"
+    - "eco give {player} 100"
+    - "msg {player} &a&lDZIĘKUJEMY ZA GŁOSOWANIE! &r&7Nagrody zostały przyznane."
+    - "msg {player} &6Możesz głosować ponownie jutro!"
+# Wiadomości
+messages:
+  no-rewards: "&c&l❌ &cNie masz żadnych nagród do odebrania!"
+  error: "&c&l⚠ &cWystąpił błąd podczas odbierania nagród. Spróbuj ponownie później."
+# Domena Twojego serwera
+server: "domena_serwera.pl"

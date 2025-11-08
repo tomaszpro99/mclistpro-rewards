@@ -1,0 +1,17 @@
+name: mclistpro-rewards
+version: '${project.version}'
+main: io.github.tomaszpro99.mclistprorewards.Mclistpro_rewards
+description: Plugin do odbierania nagród za głosowanie na liście serwerów
+author: tomaszpro www.tomasz.pro
+
+commands:
+  mcprolist:
+    description: Odbierz nagrody za głosowanie na serwer
+    usage: /<command>
+    permission: mclistpro.rewards
+    aliases: [mcrewards, votereward]
+
+permissions:
+  mclistpro.rewards:
+    description: Pozwala odebrać nagrody za głosowanie
+    default: true
